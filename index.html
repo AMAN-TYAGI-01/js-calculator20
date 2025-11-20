@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <div class="mydiv">
+        <input type="text" id="myinput" placeholder="0">
+        <button id="btn1" onclick="document.getElementById('myinput').value+=document.getElementById('btn1').innerHTML">1</button>
+<button id="btn2" onclick="document.getElementById('myinput').value+=document.getElementById('btn2').innerHTML">2</button>
+<button id="btn3" onclick="document.getElementById('myinput').value+=document.getElementById('btn3').innerHTML">3</button>
+<button id="btn4" onclick="document.getElementById('myinput').value+=document.getElementById('btn4').innerHTML">4</button>
+<button id="btn5" onclick="document.getElementById('myinput').value+=document.getElementById('btn5').innerHTML">5</button>
+<button id="btn6" onclick="document.getElementById('myinput').value+=document.getElementById('btn6').innerHTML">6</button>
+<button id="btn7" onclick="document.getElementById('myinput').value+=document.getElementById('btn7').innerHTML">7</button>
+<button id="btn8" onclick="document.getElementById('myinput').value+=document.getElementById('btn8').innerHTML">8</button>
+<button id="btn9" onclick="document.getElementById('myinput').value+=document.getElementById('btn9').innerHTML">9</button>
+<button id="btn0" onclick="document.getElementById('myinput').value+=document.getElementById('btn0').innerHTML">0</button>
+<button id="plus" onclick="document.getElementById('myinput').value+=document.getElementById('plus').innerHTML">+</button> 
+<button id="minus" onclick="document.getElementById('myinput').value+=document.getElementById('minus').innerHTML">-</button>
+<button id="divide" onclick="document.getElementById('myinput').value+=document.getElementById('divide').innerHTML">/</button>
+<button id="into" onclick="document.getElementById('myinput').value+=document.getElementById('into').innerHTML">*</button>
+<button id="ans" onclick="document.getElementById('myinput').value=eval(document.getElementById('myinput').value)">=</button>
+<button id="clr" onclick="document.getElementById('myinput').value=''">clr</button>
+<button id="dot" onclick="document.getElementById('myinput').value+=document.getElementById('dot').innerHTML">.</button>
+
+<button onclick="backbtn()"><-</button>
+
+
+
+
+
+
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
